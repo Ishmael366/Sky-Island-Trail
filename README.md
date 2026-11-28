@@ -1,2 +1,11 @@
-# Sky-Island-Trail
+# Sky Island Trail
+
 Cross a route of twelve floating islands using third-person movement and carefully judged jumps.
+
+## Build and run
+
+Open the project in Unity using the editor version in `ProjectSettings/ProjectVersion.txt`. Install the project packages, then use its scenes and Build Settings.
+
+## Project files
+
+The actual source files, configuration, and included assets are stored in this repository. Original documentation is retained under `docs/Source-README.md` when supplied. Original license and copyright notices remain with the source.
